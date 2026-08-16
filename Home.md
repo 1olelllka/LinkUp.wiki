@@ -1,4 +1,4 @@
-# LinkUp!
+### LinkUp!
 
 > **Status:** 🟢 **v2.0 released** · 🛠️ **Limited maintenance**
 
