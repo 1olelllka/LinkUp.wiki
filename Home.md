@@ -10,9 +10,9 @@ The project evolved through several major releases, gradually expanding both its
 
 | Version   | Documentation                           |
 | --------- | --------------------------------------- |
-| **v0.98** | [[LinkUp! v0.98 Release Documentation]] |
-| **v1.0**  | [[LinkUp! v1.0 Release Documentation]]  |
-| **v2.0**  | [[LinkUp! v2.0 Release Documentation]]  |
+| **v0.98-beta** | [[LinkUp! v0.98 Release Documentation]] |
+| **v1.0-stable**  | [[LinkUp! v1.0 Release Documentation]]  |
+| **v2.0-stable**  | [[LinkUp! v2.0 Release Documentation]]  |
 
 ## Project Status
 
