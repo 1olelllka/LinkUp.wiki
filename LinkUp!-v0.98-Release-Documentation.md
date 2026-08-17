@@ -406,8 +406,8 @@ The `0.98-BETA` deployment uses LocalTunnel as a custom CDN emulator for accessi
 
 - [LinkUp! Wiki Home](../)
 - **LinkUp! v0.98-BETA Documentation** — this page
-- [LinkUp! v1.0-STABLE Documentation](../)
-- [LinkUp! v2.0 Documentation](../)
+- [[LinkUp! v1.0 Release Documentation]]
+- [[LinkUp! v2.0 Release Documentation]]
 
 > 📌 Update the links above to the corresponding GitHub Wiki pages once their final URLs are established.
 
