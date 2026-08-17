@@ -411,16 +411,16 @@ The following diagram provides a simplified overview of the complete LinkUp! bac
 
 ## Service Overview
 
-| Service | Main Responsibility | Main Technology | Critical |
+| Service | Main Responsibility | Main Technology | Notes |
 |---|---|---|---|
-| **Profile Service** | User profiles, relationships and profile search | Spring Boot, Neo4j | 🛑 Yes |
-| **Posts Service** | Posts, comments and social content | Django, MongoDB | No |
+| **Profile Service** | User profiles, relationships and profile search | Spring Boot, Neo4j | 🛑 Critical |
+| **Posts Service** | Posts, comments and social content | Django, MongoDB | - |
 | **Feed Service** | Aggregates content into user feeds | Spring Boot, Redis | ⚠️ Dependent |
-| **Auth Service** | Authentication and OAuth2 | Spring Boot, MongoDB, Redis | No |
-| **Chat Service** | Real-time conversations and messages | Spring Boot, MongoDB, WebSocket | No |
-| **Stories Service** | Temporary stories | Spring Boot, MongoDB | No |
-| **Notification Service** | User notifications | Spring Boot, MongoDB, RabbitMQ | No |
-| **Image Storage Service** | Image upload and retrieval | Custom service, object storage | No |
+| **Auth Service** | Authentication and OAuth2 | Spring Boot, MongoDB, Redis | 🛑 Critical |
+| **Chat Service** | Real-time conversations and messages | Spring Boot, MongoDB, WebSocket | - |
+| **Stories Service** | Temporary stories | Spring Boot, MongoDB | - |
+| **Notification Service** | User notifications | Spring Boot, MongoDB, RabbitMQ | - |
+| **Image Storage Service** | Image upload and retrieval | Custom service, object storage | - |
 
 ---
 
@@ -455,6 +455,8 @@ The Feed Service aggregates content from other services to construct personalize
 ---
 
 ## Auth Service
+
+> 🛑 **Critical Service**
 
 The Auth Service handles user authentication and OAuth2 integration.
 
@@ -555,9 +557,9 @@ Gateway, Profile, or Auth may not have completed their startup successfully.
 # Related Documentation
 
 - [LinkUp! Wiki Home](../)
-- [LinkUp! v0.98-BETA Documentation](../)
+- [[LinkUp! v0.98 Release Documentation]]
 - **LinkUp! v1.0-STABLE Documentation** — this page
-- [LinkUp! v2.0 Documentation](../)
+- [[LinkUp! v2.0 Release Documentation]]
 
 > 📌 Links above should be updated to the corresponding GitHub Wiki pages once their final URLs are established.
 
