@@ -44,22 +44,22 @@ This approach follows a **polyglot persistence** model rather than forcing every
 ### Overview Diagram
  
 The following diagram provides an overview of the main services, communication patterns, and data stores used by LinkUp!:
- 
-<img width="1200" height="800" alt="LinkUp! Architecture Overview" src="https://github.com/user-attachments/assets/fa8beec9-68f7-49f5-89d4-e53b3c29ca31" />
+
+![LinkUpArchitectureOverview](https://github.com/user-attachments/assets/fa8beec9-68f7-49f5-89d4-e53b3c29ca31)
 
 > **Note:** The architecture shown represents the overall system design and may not reflect every implementation detail of the current `v2.0` release.
  
 ### Dependencies Diagram
- 
-<img width="1200" height="600" alt="LinkUp! Dependencies" src="https://github.com/user-attachments/assets/901709ec-f55b-4645-b8f6-adbda632ccf4" />
+
+![LinkUpDependencies](https://github.com/user-attachments/assets/901709ec-f55b-4645-b8f6-adbda632ccf4)
 
 ### Event-Driven Architecture Diagram
- 
-<img width="1200" height="800" alt="LinkUp! EDA" src="https://github.com/user-attachments/assets/1d28b209-8e46-499d-bdd8-b2c7a15f7492" />
+
+![LinkUpEDA](https://github.com/user-attachments/assets/1d28b209-8e46-499d-bdd8-b2c7a15f7492)
 
 ### Data Storage Diagram
- 
-<img width="1000" height="1000" alt="DB Overview" src="https://github.com/user-attachments/assets/d8006105-664c-4775-b62d-eeff1df720a5" />
+
+![LinkUpDBOverview](https://github.com/user-attachments/assets/d8006105-664c-4775-b62d-eeff1df720a5)
 
 #### Brief explanation
  
