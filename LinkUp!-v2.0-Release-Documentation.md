@@ -90,14 +90,82 @@ cd backend
 pip install -r requirements.txt
 python3 population_script.py
 ```
+
+*Optional, but recommended*: In order to be able to upload photos, you will need localtunnel:
+
+#### Install Node.js
+
+If Node.js is not already installed:
+
+*macOS:*
+
+```bash
+brew install node
+```
+
+*Ubuntu/Debian:*
+
+```bash
+sudo apt install -y nodejs npm
+```
+
+*Windows:*
+
+Download Node.js from the official website:
+
+https://nodejs.org/en/download
+
+#### Start LocalTunnel
+
+Run:
+
+```bash
+npx localtunnel --port 8888 --subdomain linkup
+```
+
+In another terminal, retrieve the LocalTunnel password:
+
+```bash
+curl https://loca.lt/mytunnelpassword
+```
+
+The returned value should resemble an IPv4 address.
+
+Open:
+
+```text
+https://linkup.loca.lt
+```
+
+and enter the retrieved password.
+
+### Stopping LinkUp!
+
+In a LinkUp! folder run:
+```bash
+docker compose down
+```
+
+---
  
 > **Note:** The backend's Gateway runs on `http://localhost:8080` and the frontend on `http://localhost:5173`.
  
 > **Note:** On startup, the frontend may briefly show a `500` error page — this is expected, as some services need a moment to warm up.
  
 ## Media
- 
- 
+
+### 1. Landing Page ➡️ Sign Up ➡️ Update Photo ➡️ Search Profile ➡️ Follow Profile ➡️ Update Personal Data ➡️ Delete Profile
+
+https://github.com/user-attachments/assets/205a89b3-d69c-4045-9936-5dde5087a88a
+
+### 2. Search Profile ➡️ Start Chat / Get first notification ➡️ Read notification ➡️ Simple Chatting ➡️ Delete Notifications
+
+https://github.com/user-attachments/assets/2c8473c6-f50a-4b2c-a648-7ebb34b44a52
+
+### 3. Create New Post ➡️ Check Feed ➡️ Create a Comment ➡️ Reply ➡️ Update Post ➡️ Create Story ➡️ View Story Feed ➡️ Update Story
+
+https://github.com/user-attachments/assets/918268ea-9857-4454-bb8e-5bdae3f7b914
+
 ## Architecture Overview
  
 LinkUp! uses a **hybrid distributed architecture** that combines independently deployable microservices with a shared discovery and messaging layer. The system is designed to separate major functional domains while allowing each component to use the data storage technology best suited to its responsibilities.
