@@ -12,10 +12,10 @@
   - [Core Services](#core-services)
   - [Communication](#communication)
   - [Data Storage](#data-storage)
-- [Overview Diagram](#overview-diagram)
-- [Dependencies Diagram](#dependencies-diagram)
-- [Event-Driven Architecture Diagram](#event-driven-architecture-diagram)
-- [Data Storage Diagram](#data-storage-diagram)
+  - [Overview Diagram](#overview-diagram)
+  - [Dependencies Diagram](#dependencies-diagram)
+  - [Event-Driven Architecture Diagram](#event-driven-architecture-diagram)
+  - [Data Storage Diagram](#data-storage-diagram)
 ## Release Notes
  
 - **Deleted Elasticsearch**: Takes too much memory and was not critical
