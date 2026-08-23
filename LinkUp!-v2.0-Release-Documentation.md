@@ -7,7 +7,7 @@
 - [Setup](#setup)
   - [Prerequisites](#prerequisites)
   - [Running locally (via clone)](#running-locally-via-clone)
-  - [Running locally (via Releases Tab](#running-locally-via-releases-tab)
+  - [Running locally (via Releases Tab)](#running-locally-via-releases-tab)
 - [Media](#media)
 - [Architecture Overview](#architecture-overview)
   - [Core Services](#core-services)
