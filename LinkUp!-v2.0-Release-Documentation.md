@@ -7,6 +7,7 @@
 - [Setup](#setup)
   - [Prerequisites](#prerequisites)
   - [Running locally (via clone)](#running-locally-via-clone)
+  - [Running locally (via Releases Tab)(#running-locally-via-releases-tab)
 - [Media](#media)
 - [Architecture Overview](#architecture-overview)
   - [Core Services](#core-services)
@@ -59,17 +60,32 @@
 - Docker & Docker Compose
 - *(optional)* Python 3 for population script (see below)
 - *(optional)* `.env` file with public and secret keys for Google OAuth
+
 ### Running locally (via clone)
  
 ```bash
 git clone <repo-url>
 cd linkup
-docker compose up
+docker compose up --build -d
 ```
- 
+
+### Running locally (via Releases Tab)
+
+1. Download contents of `LinkUp! - 2.0-STABLE Release`
+2. Then in terminal
+
+```bash
+unzip linkup_2.0-stable_frontend-and-files.zip
+chmod +x ./unzip.sh # optional if you encounter permission issues
+./unzip.sh # or unzip.cmd if using Windows
+docker compose up --build -d
+```
+
 *Optional*: Set up the `.env` file for Auth Service:
  
 ```bash
+cd backend/auth-service
+# Only relevant for clone:
 mv .env.example .env # Rename .env.example to .env
 ```
  
@@ -91,7 +107,7 @@ pip install -r requirements.txt
 python3 population_script.py
 ```
 
-*Optional, but recommended*: In order to be able to upload photos, you will need localtunnel:
+*Optional, but very recommended*: In order to be able to upload photos, you will need localtunnel:
 
 #### Install Node.js
 
