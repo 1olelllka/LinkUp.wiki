@@ -81,6 +81,8 @@ chmod +x ./unzip.sh # optional if you encounter permission issues
 docker compose up --build -d
 ```
 
+<hr>
+
 *Optional*: Set up the `.env` file for Auth Service:
  
 ```bash
